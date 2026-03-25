@@ -1,0 +1,15 @@
+FOTOS QUE NECESITA LA PÁGINA
+==============================
+
+Guarda aquí las siguientes fotos con exactamente estos nombres:
+
+1. foto-perfil.jpg
+   → Tu foto profesional (la del hero y la sección bio)
+   → Tamaño recomendado: mínimo 800x1000px, vertical
+
+2. foto-consultorio.jpg
+   → Foto de tu consultorio o de una consulta médica
+   → Tamaño recomendado: mínimo 1200x800px, horizontal
+
+Una vez que tengas los archivos aquí, avísale al programador
+para que actualice los src de las imágenes en index.html.
